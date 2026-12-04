@@ -3,6 +3,9 @@ import SwiftUI
 import UIKit
 
 /// Mounts the shared Kotlin controller in SwiftUI. Compose owns screen updates.
+///
+/// - Author: Stefan Bayne
+/// - Since: 2026-10-19
 private struct ComposeView: UIViewControllerRepresentable {
     func makeUIViewController(context: Context) -> UIViewController {
         MainViewControllerKt.createMainViewController()
