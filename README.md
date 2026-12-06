@@ -1,5 +1,7 @@
 # Digimon Compose
 
+![An open field notebook contains drawings of a small amber creature](docs/readme-header.jpg)
+
 A Digimon field guide built with Compose Multiplatform for Android and iOS. This separate edition of [the original Android app](https://github.com/GetRighhttt/DigimonAPIExample) is a place to practice MVI with shared UI, explicit state transitions, and live API data.
 
 ## Screenshots
